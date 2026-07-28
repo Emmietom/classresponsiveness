@@ -1,0 +1,641 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.navigation{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1660px;
+    margin: 0 auto;
+    padding: 10px;
+}
+.nav_list{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+.navigation a{
+    text-decoration: none;
+    color: black;
+}
+
+.navigation{
+    text-decoration: none;
+    color: black;
+}
+.nav_search img{
+    width: 20px;
+}
+.nav_arrow img{
+    width: 15px;
+}
+.nav_list_pro{
+    text-transform: uppercase;
+    font-weight: 600;
+}
+.hambugermenu img{
+    width: 40%;
+    display: none;
+}
+
+.hero_session{
+    background-image: url(./images/banner-img1.jpg);
+    height: calc(100vh -  45px);
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+ 
+.hero{
+    width: 50%;
+    margin: 0 auto;
+    text-align: center;
+    
+}
+
+.hero h2{
+    color: white;
+    font-size: 60px;
+     margin-bottom: 30px; 
+}
+.hero_btn{
+    padding: 20px 50px ;
+    background-color: black;
+    border: none;
+    font-weight: 600;
+    
+}
+.hero span{
+    color: white;
+}
+/* new session */
+.pages{
+    text-align: center;
+}
+.pages h2{
+    font-size: 20px;
+}
+.container_div_pages{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  padding: 100px 0px;
+}
+.container_div_pages p{
+    font-size: 22px;
+    font-weight: lighter;
+}
+.pages img{
+    width: 40px;
+}
+.pages h2{
+    padding: 10px;
+}
+.pages p{
+    margin: 0px 0px 16px;
+    line-height: 25px;
+}
+/* session 3 */
+.session3_gallery{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 10px;
+    max-width: 1660px;
+    margin: 0 auto;
+}
+.session3_gallery img{
+    width: 100%;
+}
+/* .session3 section3_header{
+    text-align: center;
+    color: #fefefe;
+} */
+
+.session_3 h2{
+    color: #fefefe;
+    text-align: center;
+    padding: 40px 0px;
+}
+.section3_t h3{
+    color: white;
+    text-align: center;
+    font-size: 18px;
+    padding: 20px 0px;
+}
+.section3_btn{
+    text-align: center;
+    padding: 60px 0;
+}
+
+.section3_btn button{
+   padding: 20px 30px;
+   font-size: 14px;
+   text-transform: uppercase;
+   background-color: #fefefe;
+   border: none;
+   font-weight: 700;
+}
+.session_3{
+    background-image: url(./images/background-22.jpg);
+}
+/* about */
+.aboutus_container{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    padding: 120px 0;
+}
+.about_us1{
+   padding-top: 40px;
+}
+
+.aboutus_2{
+    padding-bottom: 40px;
+}
+.about_us1 h1{
+    font-size: 40px;
+    margin-left: 10px;
+    padding-bottom: 10px;
+    
+}
+
+.about_us1 p{
+    margin-left: 10px;
+    padding-bottom: 15px;
+    color: #797876;
+    line-height: 30px;
+}
+
+.about_us1 ul{
+    margin-left: 30px;
+    padding-bottom: 20px;
+    color: #797876;
+    line-height: 30px;
+}
+
+.about_us1 button{
+    margin-left: 10px;
+    color: #fefefe;
+}
+.aboutus_btn{
+    padding: 15px 35px;
+    background-color: black;
+    border: none;
+    text-transform: uppercase;
+}
+.aboutus_2 img{
+      width: 100%;
+}
+
+/* team */
+.team_session{
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 20px;
+    margin: 0px 10px;
+    padding: 60px 0;
+
+}
+.team_1 img{
+      width: 100%;
+}
+.team_header h1{
+      text-align: center;
+      font-size:50px ;
+      color: #797876;
+
+}
+.team_session h2{
+      text-align: center;
+     
+      font-size: 20px;
+}
+
+.team_session h3{
+      text-align: center;
+      color: #797876;
+}
+
+.product_container{
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 20px;
+    padding: 20px 10px;
+}
+
+.product_container_text{
+    display: flex;
+    justify-content: space-between;
+}
+.product_container_text{
+    padding: 30px 10px;
+}
+.product_container img{
+    width: 100%;
+}
+.product_container_text h1{
+    font-size: 50px;
+}
+.view_btn{
+    padding: 20px 40px;
+    border: none;
+    background-color: black;
+    color: white;
+}
+.prod_txt{
+    display: flex;
+    justify-content: space-between;
+}
+
+.prod_txt h3{
+    font-weight: 600;
+}
+
+.dot_icon img{
+     width: 5%;
+     padding: 5px ;
+}
+
+/* price */
+
+.price1 img{
+     border-radius: 50%;
+     width: 100%;
+}
+.pricediv{
+    width: 30%;
+}
+.price1{
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    
+}
+
+.price_container{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    padding: 100px 50px;
+    gap: 70px;
+}
+.prc1 {
+    display: flex;
+    justify-content: space-between;
+}
+.price_packages{
+    background-image: url(./images/background-11.jpg);
+    padding-top: 120px;
+    text-align: center;
+}
+
+.price_packages h1{
+    color: white;
+    font-size: 50px;
+}
+
+.prc1 h3{
+    color: #fefefe;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+.p-text p{
+     color: #fefefe;
+     line-height: 30px;
+}
+/* gallery */
+  .images_div{
+      column-width: 350px;
+      gap: 20px;
+      
+      
+  }
+
+  .images_div img{
+       width: 100%;
+       padding:10px px;
+
+  }
+
+  .gallery h1{
+    text-align: center;
+    padding: 100PX;
+    font-size: 50px;
+
+  }
+.gallery_btn{
+    border: none;
+    background-color: black;
+    color: white;
+    padding: 10px 30px;
+    font-size: 15px ;
+    text-align: center;
+}
+.gll_btn{
+    padding-top: 40px;
+    text-align: center;
+}
+
+.gallery{
+    margin-bottom: 50px;
+   
+}
+
+/* testimonials */
+.test_div1 img{
+     border-radius: 50%;
+     width: 100%;
+}
+.test_main{
+    display: flex;
+    gap: 40px;
+    width: 60%;
+}
+.test_main2 img{
+    width: 10%;
+    
+}
+.test_main2{
+    justify-content: center;
+    justify-items: center;
+}
+.test_con{
+    background-color: #fefefe;  
+   padding: 50px 30px;
+}
+.testimony_section{
+    background-image: url(./images/img2/testimonial-bg.jpg);
+     padding: 120px 100px;  
+    margin: 40px auto;
+}
+
+.jenny_test h1{
+    padding-top: 10px;
+}
+/* blog section */
+.blog_img{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    padding: 20px 10px;
+    gap: 20px;
+}
+ .blog_img img{
+    width: 100%;
+} 
+.blog_btn{
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 20px 40px;
+}
+.blog_text_parent .blog_text h1{
+      text-align: left;
+      font-size: 18px;
+      padding: 10px 0;
+   }
+ .blog_text_parent .blog_text p{
+     line-height: 25px;
+ }
+.blog_section{
+    padding: 70px 0px 50px 0px;
+     
+}
+.blog_section h1{
+      text-align: center;
+}
+.blog_btnsec{
+    text-align: center;
+}
+/* from section */
+.form{
+    width: 60%;
+    margin: 20px auto;
+}
+.form input,
+ .form textarea{
+       width: 100%;
+       margin-bottom: 20px;
+       padding: 20px;
+}
+.form_grid{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+.form_btn{
+    text-align: center;
+}
+.btn_form{
+    background-color: white;
+    border: none;
+    color: black;
+    padding: 15px 30px;
+    border-radius: 3px;
+}
+.form_section{
+    background-image: url(./images/background-22.jpg);
+    padding:30px 0 ;
+    
+}
+.form_text{
+    text-align: center;
+    padding-top: 40px;
+    color: white;
+    line-height: 40px;
+}
+.form_text h1{
+    font-size: 40px;
+}
+/* footer */
+.icons img{
+    width: 80%;
+    padding: 4px;
+}
+.icons{
+      border-radius: 50%;
+      border: 0.5px solid black;
+      width: 30px;
+}
+.icons_together{
+     display: grid;
+    grid-template-columns: repeat(5, 1fr);
+   width: 10%;
+   gap: 5px;
+}
+.container2{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+.footer_container{
+    display: grid;
+    grid-template-columns:1fr 2fr;
+    padding: 50px 20px;
+    gap: 20px;
+}
+.container_div h1{
+    padding-bottom: 20px;
+}
+.container_div p{
+    padding-bottom: 20px;
+    color: #797876;
+}
+.container2 h1{
+    font-size: 15px;
+    padding-bottom: 10px;
+}
+.container2 li{
+    list-style: none;
+    color: #797876;
+}
+.last_footer{
+  text-align: center;
+  padding:20px ;
+  color: #797876;
+}
+.last_footer a{
+ color: rgb(70, 66, 66);
+}
+
+/* footer */
+
+@media (max-width:2600px) {
+      .images_div{
+      column-width: 800px;
+      gap: 20px;
+      
+  }
+
+    
+}
+@media (max-width: 606px) {
+    .hero h2{
+    color: white;
+    font-size: 45px;
+}
+    
+}
+@media (max-width: 762px) {
+    .container_div_pages{
+      grid-template-columns: repeat(1, 1fr);
+      padding: 100px 0px;
+}
+     
+  
+}
+@media (max-width: 990px) {
+    .nav_list{
+        display: none;
+    }
+    .hambugermenu img{
+    width: 40%;
+    display: block;
+}
+
+    .session3_gallery{
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 10px;
+    max-width: 1660px;
+    margin: 0 auto;
+}
+
+.team_session{
+    grid-template-columns: repeat(2, 1fr);
+}
+   .product_container{
+      grid-template-columns: repeat(3, 1fr);
+   }
+
+   .prod_txt{
+    display: flex;
+    justify-content: space-between;
+}
+
+   .blog_img{
+   
+    grid-template-columns: repeat(2, 1fr);
+}
+.container2{
+   grid-template-columns: repeat(2, 1fr);
+}
+
+}
+
+@media (max-width:767px) {
+    .session3_gallery{
+        grid-template-columns: repeat(1, 1fr);
+    }
+       .aboutus_container{
+    grid-template-columns: repeat(1, 1fr);
+    /* padding: 120px 0; */
+}
+
+.aboutus_2{
+        padding-top: 200px;
+     }
+
+     .about_us1{
+         order: 2;
+     }
+     .aboutus_2{
+        order: 1;
+     }
+
+     .team_session{
+  
+    grid-template-columns: repeat(1, 1fr);
+   }
+     
+   .price_container{
+  
+    grid-template-columns: repeat(1, 1fr);
+}
+
+.images_div{
+      column-width: 600px;
+      gap: 30px;
+
+      padding: 30px 10px;
+      
+  }
+   .blog_img{
+   
+    grid-template-columns: repeat(1, 1fr);
+
+}
+
+.product_container{
+  
+    grid-template-columns: repeat(1, 1fr);
+    
+}
+
+.form_grid{
+    grid-template-columns: repeat(1, 1fr);
+   
+}
+
+.test_main{
+    display: grid;
+    grid-template-rows : repeat(1, 1fr);
+}
+.footer_container{
+   grid-template-columns:repeat(1, 1fr);
+}
+.container2{
+   grid-template-columns: repeat(1, 1fr);
+}
+}
+
+@media (max-width:1500px) {
+      .images_div{
+      column-width: 300px;
+      gap: 20px;
+      
+  }
+
+    
+}
